@@ -79,12 +79,7 @@ body {
     font-weight: 700;
 }
 
-t-weight: 400; {
-  margin-top: 15px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
+
 
 .buttons__top {
   width: 100%;
